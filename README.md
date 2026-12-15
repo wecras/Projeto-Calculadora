@@ -10,19 +10,19 @@ ele salva o numero que estava na tela numa variavel, e aguarda o proximo numero 
 <h1>#Primeiro programa ( A Calculadora )
  
 
-<h2>##Pontos fortes: <br>
-1. funcional <br>
-2. rapida <br>
-3. facil de usar <br>
+# Pontos fortes:
+1. funcional 
+2. rapida 
+3. facil de usar 
 
-<h2>##Pontos Negativos: <br>
-1.Simples ( não suporta funções mais avançadas como uma calculadora cientifica ) <br>
-2.impratico <br>
-3.nada bem acabado <br>
+# Pontos Negativos: 
+1.Simples ( não suporta funções mais avançadas como uma calculadora cientifica ) 
+2.impratico 
+3.nada bem acabado 
 
-<h2>##tecnologias utilizadas:<br>
-## HTML,CSS,JS<br>
+# tecnologias utilizadas:
+## *HTML,CSS,JS*
 
 ![Calculadora](public/Calc.PNG)
 
-<h2> É um projeto pequeno, mas tenho carinho por ele, pois representa aonde tudo começou para mim </h2>
+## É um projeto pequeno, mas tenho carinho por ele, pois representa aonde tudo começou para mim 
